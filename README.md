@@ -1,7 +1,7 @@
-# heh-2
+# Callout
 [Made by F1r3Amb3r/Amb3r](https://github.com/MysticMoonlightGlow)
 # DRAMA/CALLOUT
-Bro this so old and yet it gets worse LOL
+Bro this so old and yet it gets worse LOL (I decicded to leave this in the open and MAYBE make it a word doc later.)
 Quick Introduction. This rentry is about my ex. They have no social links as I know of (github) or I just don't remember so I have no account to give to yall so yall can block them. But if you guys do wanna know what names they go by so you can watch out for them, they go by these names:
 * Crimson
 * Maxim/Max
