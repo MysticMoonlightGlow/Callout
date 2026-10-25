@@ -49,8 +49,7 @@ YES V0r3. HE HAS SENT COUNTLESS PICTURES OF IT. He talked about organs while sen
 
 Yes. Admited to stalking my rentry for "like" a month. Anything past 4 is about the time I gave him a second chance. And the first thing he tells me is that he STALKED me. And when we stopped being friends again because of something else he told me "I forgot about that." I'm mysticmoonlightglow btw and my ex is "Sigh ... Felix"
 ![](https://i.postimg.cc/W39j2Vtz/Screenshot-20241204-142008-Discord.webp)
-I bet your wonder why I even still tried to give him a chance after he told me this BS. Because I wanted to give him a chance! I really did but every since he told me ts I was freaked out and I'm still paranoid to this day. Hell I even cry thinking some other people MIGHT be stalking me now thanks to this.
-
+I bet your wonder why I even still tried to give him a chance after he told me this BS. Because I wanted to give him a chance! I really did but every since he told me ts I was freaked out.
 # 6. Was gonna blame his sh on me and said ./hj(half joke)
 
 While yes he had told me sorry about ts. I don't even know why he thought this was a good thing to tell me. I'll just post the images and let them speak for themsevelves. I'm "Wolverine's Man Wh0r3" and my ex is still "Sigh .. Felix"
