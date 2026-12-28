@@ -62,10 +62,10 @@ Do I even have to say why this is wrong to begin with?
 ![](https://i.postimg.cc/PxXm9gC2/image.webp)![](https://i.postimg.cc/gcfKkBQk/image.webp)
 Also the spoiled word is r4p3. I don't even think I need to say why this is wrong. Why are you even sending me a non con fanfic knowing I HATE those and that they are wrong ANYWAYS. Even if you didn't knew, why did you still send me it?? this has to be some sort of ragebait bcs why do you even have that fanfic idoyt
 
-# 8. SENT "CHEESE PIZZA" OR CP
+# 8. SENT "CHEESE PIZZA" OR csam
 
 ![](https://i.postimg.cc/hG6kZL4G/image.png)
-The image is not there because I deleted it. I did NOT want to see cp and they sent it ANYWAYS. While they did send it out of disgust, it was still kinda weird to send the image too me (obviously bcs i told them repeatedly I didn't want to see it). Btw I'm "Noisy freak" in this one with the dark choco pfp
+The image is not there because I deleted it. I did NOT want to see csam and they sent it ANYWAYS. While they did send it out of disgust, it was still kinda weird to send the image too me (obviously bcs i told them repeatedly I didn't want to see it). Btw I'm "Noisy freak" in this one with the dark choco pfp
 ***
 # Part 2 - Felix and My brother(Wisk)
 This is part 2 of this drama or well like just what else he was doing. This is about Felix and my brother.
